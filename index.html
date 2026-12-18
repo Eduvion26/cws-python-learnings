@@ -9,7 +9,7 @@
 :root{--bg:#090909;--panel:#141414;--panel2:#1b1b1b;--line:#292929;--orange:#ff7a1a;--gold:#ffad42;--text:#f5f5f5;--muted:#a1a1aa;--green:#55d68b}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}button,input{font:inherit}a{color:inherit;text-decoration:none}.topbar{height:68px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 5%;position:sticky;top:0;background:#090909ed;backdrop-filter:blur(14px);z-index:10}.brand{font-weight:850;letter-spacing:-.5px}.brand span{color:var(--orange)}.menu-toggle{width:42px;height:42px;display:grid;place-content:center;gap:5px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;cursor:pointer}.menu-toggle span{display:block;width:19px;height:2px;background:var(--text);border-radius:3px;transition:transform .2s,opacity .2s}.menu-toggle[aria-expanded="true"] span:first-child{transform:translateY(7px) rotate(45deg)}.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}.menu-toggle[aria-expanded="true"] span:last-child{transform:translateY(-7px) rotate(-45deg)}.toplinks{display:none;position:absolute;right:5%;top:calc(100% + 8px);min-width:190px;padding:9px;background:#141414;border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 35px #0009;flex-direction:column;gap:3px;color:var(--muted);font-size:14px}.toplinks.open{display:flex}.toplinks a{padding:11px 12px;border-radius:8px}.toplinks a:hover{color:var(--gold);background:#ff7a1a12}.hero{padding:54px 5% 35px;background:radial-gradient(ellipse at 15% 0%,#ff7a1a20,transparent 45%)}.eyebrow{color:var(--orange);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.08;letter-spacing:-2px;margin:12px 0}.hero h1 span{color:var(--gold)}.hero p{max-width:650px;color:var(--muted);line-height:1.7;margin:0}.hero-actions{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}.btn{border:0;border-radius:10px;padding:12px 18px;font-weight:750;cursor:pointer;background:linear-gradient(135deg,var(--orange),var(--gold));color:#17100a}.btn.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line)}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px;max-width:620px}.stat{background:#141414bd;border:1px solid var(--line);padding:14px;border-radius:12px}.stat strong{display:block;font-size:21px}.stat small{color:var(--muted)}.layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:24px;padding:25px 5% 70px;max-width:1500px;margin:auto}.sidebar{align-self:start;position:sticky;top:88px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px}.side-title{font-weight:800;margin-bottom:12px}.progress-track{height:7px;background:#303030;border-radius:9px;overflow:hidden;margin:10px 0}.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--orange),var(--gold));transition:width .3s}.progress-label{font-size:12px;color:var(--muted)}.search{width:100%;background:#0d0d0d;border:1px solid var(--line);border-radius:9px;padding:11px;color:white;margin:16px 0}.module{margin:16px 0}.module h3{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1.4px;margin:0 0 8px}.lesson-link{display:flex;align-items:center;gap:9px;padding:10px;border-radius:9px;color:#c5c5c5;font-size:13px;cursor:pointer}.lesson-link:hover,.lesson-link.active{background:#2a1b12;color:var(--gold)}.lesson-link .check{margin-left:auto;color:var(--green)}.content{min-width:0}.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,30px);margin-bottom:18px}.welcome{display:flex;justify-content:space-between;gap:18px;align-items:center}.welcome h2{font-size:25px;margin:7px 0}.welcome p{color:var(--muted);line-height:1.6;margin:0}.python-mark{font-size:50px}.section-title{font-size:20px;margin:0 0 15px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.topic-card{background:var(--panel2);border:1px solid var(--line);border-radius:13px;padding:17px;cursor:pointer;transition:.2s}.topic-card:hover{border-color:var(--orange);transform:translateY(-2px)}.topic-card .emoji{font-size:24px}.topic-card h3{font-size:16px;margin:10px 0 5px}.topic-card p{font-size:13px;color:var(--muted);line-height:1.5;margin:0}.tag{display:inline-block;margin-top:12px;font-size:11px;color:var(--gold);background:#ff7a1a18;padding:5px 8px;border-radius:20px}.lesson-view h2{font-size:27px;margin:7px 0 12px}.lesson-view p,.lesson-view li{color:#c8c8c8;line-height:1.75}.lesson-view h3{margin-top:24px}.code{background:#080808;border:1px solid #303030;border-radius:11px;padding:16px;overflow:auto;color:#f5c47b;font:13px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre}.note{border-left:3px solid var(--orange);background:#ff7a1a12;padding:13px 15px;border-radius:0 9px 9px 0;color:#ddd;line-height:1.6;margin:18px 0}.lesson-actions{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:24px}.quiz-question{padding:15px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;margin:12px 0}.quiz-question p{font-weight:700;margin:0 0 10px}.option{display:block;padding:9px 11px;border:1px solid var(--line);border-radius:8px;margin:7px 0;color:#ccc;cursor:pointer}.option:has(input:checked){border-color:var(--orange);background:#ff7a1a12}.result{color:var(--gold);font-weight:800;margin-top:12px}.empty{color:var(--muted);padding:18px;text-align:center}.footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid var(--line);font-size:13px}.hidden{display:none!important}
 
-.playground-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.editor-wrap,.output-wrap{background:#080808;border:1px solid #303030;border-radius:12px;overflow:hidden}.editor-head{display:flex;justify-content:space-between;align-items:center;padding:11px 14px;background:#171717;border-bottom:1px solid #303030;color:#ddd;font-size:13px}.editor-wrap textarea{display:block;width:100%;min-height:260px;resize:vertical;background:#080808;color:#f5c47b;border:0;outline:0;padding:16px;font:14px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;tab-size:4}.output-body{min-height:260px;max-height:420px;overflow:auto;padding:16px;color:#d7d7d7;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace}.play-actions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.play-status{color:var(--muted);font-size:12px;margin-left:auto;align-self:center}.play-note{color:var(--muted);font-size:12px;line-height:1.6;margin-top:12px}.btn:disabled{opacity:.55;cursor:wait}
+.playground-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.editor-wrap,.output-wrap{background:#080808;border:1px solid #303030;border-radius:12px;overflow:hidden}.editor-head{display:flex;justify-content:space-between;align-items:center;padding:11px 14px;background:#171717;border-bottom:1px solid #303030;color:#ddd;font-size:13px}.editor-wrap textarea{display:block;width:100%;min-height:260px;resize:vertical;background:#080808;color:#f5c47b;border:0;outline:0;padding:16px;font:14px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;tab-size:4}.output-body{min-height:260px;max-height:420px;overflow:auto;padding:16px;color:#d7d7d7;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace}.play-actions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.play-status{color:var(--muted);font-size:12px;margin-left:auto;align-self:center}.play-note{color:var(--muted);font-size:12px;line-height:1.6;margin-top:12px}.btn:disabled{opacity:.55;cursor:wait}.project-card{cursor:default}.project-card:hover{transform:translateY(-2px)}.project-load{margin-top:14px;width:100%;padding:10px 12px;font-size:12px}.project-card .tag{margin-bottom:2px}
 @media(max-width:850px){.layout{grid-template-columns:1fr}.sidebar{position:static}}@media(max-width:520px){.topbar{padding:0 4%;height:60px}.toplinks{font-size:12px}.hero{padding:38px 5% 25px}.stats{gap:7px}.stat{padding:10px}.stat strong{font-size:18px}.layout{padding:18px 4% 50px}.cards{grid-template-columns:1fr}.playground-grid{grid-template-columns:1fr}.welcome{align-items:flex-start}.python-mark{font-size:38px}}
 </style>
 </head>
@@ -27,7 +27,7 @@
 print("Hello,", name)
 print("Welcome to Code With Shaurya!")</textarea></div><div class="output-wrap"><div class="editor-head"><strong>▸ Output</strong><span id="pyOutputState">Ready</span></div><pre class="output-body" id="pythonOutput" aria-live="polite">Your program output will appear here.</pre></div></div><div class="play-actions"><button class="btn" id="runPythonBtn" onclick="runPythonCode()">▶ Run Code</button><button class="btn secondary" onclick="loadPythonSample()">↻ Load Example</button><button class="btn secondary" onclick="clearPythonOutput()">Clear Output</button><span class="play-status" id="pyStatus">Preparing Python engine…</span></div><p class="play-note">Runs in your browser using Pyodide (Python compiled to WebAssembly). The first run needs an internet connection to load the Python engine. Avoid endless loops; a run is stopped automatically if it takes too long.</p></section>
 <section class="panel" id="practice"><div class="eyebrow">CHECK YOUR UNDERSTANDING</div><h2 class="section-title">Quick Python Quiz</h2><p style="color:var(--muted);margin-top:-5px">Choose one answer for each question, then check your score.</p><form id="quizForm"></form><button class="btn" onclick="checkQuiz()">Check Answers</button><div class="result" id="quizResult" aria-live="polite"></div></section>
-<section class="panel"><div class="eyebrow">KEEP BUILDING</div><h2 class="section-title">Your first mini-projects</h2><div class="cards"><article class="topic-card"><div class="emoji">🧮</div><h3>Simple Calculator</h3><p>Use input, numbers, operators and conditions to build a basic calculator.</p><span class="tag">Beginner project</span></article><article class="topic-card"><div class="emoji">🎯</div><h3>Number Guessing Game</h3><p>Practise loops, conditions and user input in a small guessing game.</p><span class="tag">Beginner project</span></article><article class="topic-card"><div class="emoji">📒</div><h3>Student Marks Manager</h3><p>Store names and marks, calculate results and display a simple report.</p><span class="tag">Practice project</span></article><article class="topic-card"><div class="emoji">📇</div><h3>Contact Book</h3><p>Practise lists, dictionaries and functions by organising contacts.</p><span class="tag">Practice project</span></article></div></section>
+<section class="panel" id="miniProjects"><div class="eyebrow">KEEP BUILDING</div><h2 class="section-title">Your first mini-projects</h2><p style="color:var(--muted);margin-top:-5px">Choose a project to load its complete Python code into the Playground. Then press Run Code to see it work.</p><div class="cards"><article class="topic-card project-card"><div class="emoji">🧮</div><h3>Simple Calculator</h3><p>Add, subtract, multiply and divide two sample numbers.</p><span class="tag">Beginner · Operators</span><button class="btn project-load" onclick="loadProject('calculator')">Open in Playground →</button></article><article class="topic-card project-card"><div class="emoji">🎯</div><h3>Number Guessing Game</h3><p>Try sample guesses and get hints until the secret number is found.</p><span class="tag">Beginner · Loops & Conditions</span><button class="btn project-load" onclick="loadProject('guess')">Open in Playground →</button></article><article class="topic-card project-card"><div class="emoji">📒</div><h3>Student Marks Manager</h3><p>Calculate a student's average, total and result from subject marks.</p><span class="tag">Practice · Lists & Conditions</span><button class="btn project-load" onclick="loadProject('marks')">Open in Playground →</button></article><article class="topic-card project-card"><div class="emoji">📇</div><h3>Contact Book</h3><p>Save sample contacts in a dictionary and search for a contact.</p><span class="tag">Practice · Dictionaries</span><button class="btn project-load" onclick="loadProject('contacts')">Open in Playground →</button></article></div></section>
 </div></main>
 <footer class="footer">© 2026 Code With Shaurya · Learn • Practise • Create</footer>
 <script>
@@ -74,6 +74,89 @@ function finishPyRun(label){clearTimeout(pyTimer);pyBusy=false;const b=document.
 function runPythonCode(){if(pyBusy)return;if(!pyReady){document.getElementById("pyStatus").textContent="Python engine is still loading. Run will be available as soon as it is ready.";return;}const code=document.getElementById("pythonCode").value;if(!code.trim()){document.getElementById("pythonOutput").textContent="Write some Python code first.";return;}pyBusy=true;const b=document.getElementById("runPythonBtn");b.disabled=true;b.textContent="Running…";document.getElementById("pythonOutput").textContent="Running...";document.getElementById("pyOutputState").textContent="Running";document.getElementById("pyStatus").textContent="Starting Python…";const id=++pyRunId;const send=()=>{if(!pyBusy||id!==pyRunId)return;if(!pyReady){pyTimer=setTimeout(send,150);return;}document.getElementById("pyStatus").textContent="Executing code…";pyTimer=setTimeout(()=>{if(pyBusy&&id===pyRunId){pyWorker.terminate();pyWorker=null;pyReady=false;appendPyOutput("Execution stopped: time limit reached. Check for an endless loop.",true);finishPyRun("Stopped");}},8000);pyWorker.postMessage({type:"run",code});};send();}
 function loadPythonSample(){document.getElementById("pythonCode").value='for number in range(1, 6):\n    print("Number:", number)';document.getElementById("pythonOutput").textContent="Example loaded. Press Run Code.";document.getElementById("pyOutputState").textContent="Ready";}
 function clearPythonOutput(){document.getElementById("pythonOutput").textContent="Output cleared.";document.getElementById("pyOutputState").textContent="Ready";}
+const miniProjects={
+calculator:`# SIMPLE CALCULATOR
+first_number = 24
+second_number = 6
+
+print("First number:", first_number)
+print("Second number:", second_number)
+print("Addition:", first_number + second_number)
+print("Subtraction:", first_number - second_number)
+print("Multiplication:", first_number * second_number)
+if second_number != 0:
+    print("Division:", first_number / second_number)
+else:
+    print("Cannot divide by zero")
+`,
+guess:`# NUMBER GUESSING GAME
+secret_number = 7
+guesses = [3, 9, 5, 7]
+
+print("Guess the secret number from 1 to 10!")
+for guess in guesses:
+    print("Your guess:", guess)
+    if guess == secret_number:
+        print("Correct! You found the number.")
+        break
+    elif guess < secret_number:
+        print("Too low. Try a bigger number.")
+    else:
+        print("Too high. Try a smaller number.")
+else:
+    print("Game over! The number was", secret_number)
+`,
+marks:`# STUDENT MARKS MANAGER
+student_name = "Aarav"
+marks = {
+    "Maths": 85,
+    "Science": 92,
+    "English": 78
+}
+
+total = sum(marks.values())
+average = total / len(marks)
+
+print("Student:", student_name)
+print("\\nSubject marks:")
+for subject, score in marks.items():
+    print(subject + ":", score)
+print("\\nTotal:", total)
+print("Average:", round(average, 2))
+if average >= 40:
+    print("Result: PASS")
+else:
+    print("Result: NEEDS PRACTICE")
+`,
+contacts:`# CONTACT BOOK
+contacts = {
+    "Aarav": "9876543210",
+    "Rahul": "9123456780",
+    "Priya": "9988776655"
+}
+
+print("MY CONTACT BOOK")
+for name, phone in contacts.items():
+    print(name + ":", phone)
+
+search_name = "Rahul"
+print("\\nSearching for:", search_name)
+if search_name in contacts:
+    print("Phone number:", contacts[search_name])
+else:
+    print("Contact not found")
+`
+};
+function loadProject(projectName){
+    const code=miniProjects[projectName];
+    if(!code)return;
+    document.getElementById("pythonCode").value=code;
+    document.getElementById("pythonOutput").textContent="Project code loaded. Press Run Code to run it.";
+    document.getElementById("pyOutputState").textContent="Ready";
+    document.getElementById("playground").scrollIntoView({behavior:"smooth",block:"start"});
+    document.getElementById("pythonCode").focus({preventScroll:true});
+}
+
 
 renderQuiz();updateProgress();
 // Start downloading and initializing Python as soon as the page opens.
